@@ -1,0 +1,31 @@
+[project]
+name = "electronicsnetwork"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.13.5"
+dependencies = [
+    "django",
+    "djangorestframework",
+    "django-cors-headers",
+    "psycopg2-binary",
+    "django-filter",
+    "drf-spectacular",
+    "python-dotenv",
+    "dotenv>=0.9.9",
+]
+
+[project.optional-dependencies]
+dev = [
+    "black>=23.0.0",
+    "mypy>=1.0.0",
+    "pytest>=7.0.0",
+]
+
+[build-system]
+requires = ["setuptools"] 
+build-backend = "setuptools.build_meta"
+
+[tool.black]
+target-version = ['py311']
+line-length = 119
